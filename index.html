@@ -25,8 +25,8 @@
     <nav class="nav" aria-label="Navigation principale">
       <!-- Logo -->
       <a href="#hero" class="nav__logo" aria-label="FBE Technologies">
-        <span class="nav__logo-fbe">FB<span class="nav__logo-dot">E</span></span>
-        <span class="nav__logo-sub">Technologies</span>
+        <span class="nav__logo-fbe">MOUN<span class="nav__logo-dot">TOU</span></span>
+        <span class="nav__logo-sub">Ben-Riche</span>
       </a>
 
       <!-- Liens -->
@@ -58,7 +58,7 @@
         <div style=" background: var(--c-gold); color:#000;
   padding: .1rem .8rem; border-radius: var(--r-full);
 " aria-label="Catégorie">
-          <i class="fa-solid fa-bolt"></i> Cabinet d'Expertise en Ingénierie Électrique
+          <i class="fa-solid fa-bolt"></i>FBE: Cabinet d'Expertise en Ingénierie Électrique
         </div>
 
         <h1 class="hero__name au d2">
@@ -271,51 +271,78 @@
 </section>
 
 
-<!-- livres -->
-<section class="books" id="books">
+
+
+<!--  BOOKS — Publications de l'auteur -->
+<section class="books" id="books" aria-labelledby="books-h">
   <div class="container">
-    <div class="books__head reveal">
-      <div class="eyebrow"><i class="fa-solid fa-book"></i> Publications Techniques</div>
-      <h2 class="section-h reveal" id="about-h">Ouvrages de référence pour électriciens<span style="color:var(--c-gold)">.</span></h2>
-    </div>
+
+    <header class="books__head">
+      <div class="eyebrow reveal">Publications</div>
+      <h2 class="section-h reveal" id="books-h">
+        Deux ouvrages de<br>référence pour les<br>électriciens<span style="color:var(--c-gold)">.</span>
+      </h2>
+      <p class="section-sub reveal" style="margin-inline:auto">
+        Publiés aux Éditions FBE Technologies, ces guides pratiques comblent le fossé
+        entre théorie normative et réalité du terrain.
+      </p>
+    </header>
 
     <div class="books__grid">
-      <article class="book-card reveal">
-        <div class="book-cover">
+
+      <!-- LIVRE 1 -->
+      <article class="book-card reveal" aria-labelledby="book1-title">
+        <div class="book-cover" aria-hidden="true">
           <img src="images/Couverture_ELECTRICITE.jpg" alt="L'Électricité pour les Électriciens">
         </div>
         <div class="book-info">
-          <p class="book-cat">Manuel Pratique</p>
-          <h3 class="book-title">L'Électricité pour les Électriciens</h3>
-          <p class="book-sub">Maîtriser les fondamentaux du métier.</p>
-          <p class="book-desc">Un guide complet conçu pour les professionnels du terrain, alliant théorie rigoureuse et applications pratiques.</p>
+          <p class="book-cat"><i class="fas fa-book"></i> Technique Électrique</p>
+          <h3 class="book-title" id="book1-title">
+            L'Électricité Pour Les Électriciens
+          </h3>
+          <p class="book-sub">Les bases, les secrets et les erreurs à éviter</p>
+          <p class="book-desc">
+            Le pont indispensable entre théorie et terrain. Dimensionnement NF C 15-100,
+            lecture des schémas d'architecture, diagnostic de pannes complexes, 5 règles
+            d'or du technicien compétent.
+          </p>
           <div class="book-meta">
-            <span class="book-pill">Ben-Riche MOUNTOU</span>
-            <span class="book-pill">Format Papier & Numérique</span>
+            <span class="book-pill">Première édition</span>
+            <span class="book-pill">Avril 2025</span>
+            <span class="book-pill">FBE Technologies</span>
           </div>
-          <a href="https://a.co/d/08gkILpA" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">Achatez sur Amazon<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+<a href="https://a.co/d/08gkILpA" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">Achatez sur Amazon<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
         </div>
       </article>
 
-      <article class="book-card reveal">
-        <div class="book-cover">
+      <!-- LIVRE 2 -->
+      <article class="book-card reveal" aria-labelledby="book2-title">
+        <div class="book-cover" aria-hidden="true">
           <img src="images/Couverture_CONCEPTION.jpg" alt="Conception Électrique et Architecturale">
         </div>
         <div class="book-info">
-          <p class="book-cat">Expertise Ingénierie</p>
-          <h3 class="book-title">Conception Électrique et Architecturale</h3>
-          <p class="book-sub">Normes NF C 15-100 et design.</p>
-          <p class="book-desc">L'ouvrage de référence pour la conception de plans électriques conformes aux standards internationaux.</p>
+          <p class="book-cat"><i class="fas fa-book"></i> Ingénierie Avancée</p>
+          <h3 class="book-title" id="book2-title">
+            Conception Électrique &amp; Architecturale
+          </h3>
+          <p class="book-sub">Guide pratique NF C 15-100, EN 12464-1 et règles d'application</p>
+          <p class="book-desc">
+            Le guide de référence pour maîtriser la synergie entre puissance électrique
+            et architecture. Distribution, éclairage, cheminement, conformité normative
+            et autonomie décisionnelle.
+          </p>
           <div class="book-meta">
-            <span class="book-pill">Ben-Riche MOUNTOU</span>
-            <span class="book-pill">Expertise Bureau d'Étude</span>
+            <span class="book-pill">Première édition</span>
+            <span class="book-pill">2025</span>
+            <span class="book-pill">FBE Technologies</span>
           </div>
           <a href="https://amzn.eu/d/0iBi1WhK" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">Acheter sur Amazon<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
         </div>
       </article>
-    </div>
+
+    </div><!-- /books__grid -->
   </div>
-</section>
+</section><!-- /books -->
 
 
 
