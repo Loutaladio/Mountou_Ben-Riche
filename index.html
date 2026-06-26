@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ben-Riche MOUNTOU — Ingénieur Électrotechnicien, fondateur de FBE Technologies. Formation professionnelle, bureau d'étude, livres techniques.">
+  <title>Ben-Riche MOUNTOU | FBE Technologies</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="manifest" href="images/site.webmanifest">
+</head>
+<body>
+
+<!--  BACKGROUND ATMOSPHERIC GLOW LAYERS -->
+<div class="bg-atmo" aria-hidden="true"></div>
+<div class="bg-atmo-3" aria-hidden="true"></div>
+
+<!--  HEADER — Navigation flottante -->
+<header class="header" id="js-header">
+  <div class="container">
+    <nav class="nav" aria-label="Navigation principale">
+      <!-- Logo -->
+      <a href="#hero" class="nav__logo" aria-label="FBE Technologies">
+        <span class="nav__logo-fbe">FB<span class="nav__logo-dot">E</span></span>
+        <span class="nav__logo-sub">Technologies</span>
+      </a>
+
+      <!-- Liens -->
+      <ul class="nav__links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#ecosystem">Entreprises</a></li>
+        <li><a href="#books">Livres</a></li>
+        <li><a href="#formations">Formations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- CTA -->
+      <div class="nav__right">
+        <a href="https://ucfwkgup.mychariow.shop" target="_blank" rel="noopener" class="btn btn--primary">
+          Boutique&nbsp;→
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!--  HERO — Section principale asymétrique -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero__inner">
+
+      <!-- Colonne texte (gauche) -->
+      <div class="hero__text">
+        <div style=" background: var(--c-gold); color:#000;
+  padding: .1rem .8rem; border-radius: var(--r-full);
+" aria-label="Catégorie">
+          <i class="fa-solid fa-bolt"></i> Cabinet d'Expertise en Ingénierie Électrique
+        </div>
+
+        <h1 class="hero__name au d2">
+          Ben-Riche<br>
+          <span class="hero__name--gold">MOUNTOU</span>
+        </h1>
+
+        <p class="hero__role au d3">
+          Ingénieur Électrotechnicien &nbsp;·&nbsp; Consultant &nbsp;·&nbsp; Formateur
+        </p>
+
+        <div class="hero__divider au d3" aria-hidden="true"></div>
+
+        <p class="hero__desc au d4">
+          Expert reconnu en bureau d'études et en formation professionnelle.
+          Spécialisé dans les normes <strong style="color:var(--c-p)">NF C 15-100</strong>,
+          <strong style="color:var(--c-p)">EN 12464-1</strong> et les systèmes d'automatisation
+          industrielle (TIA Portal, Zelio Soft). Fondateur de FBE Technologies et FBE Travel.
+        </p>
+
+        <div class="hero__cta au d5">
+          <a href="#formations" class="btn btn--primary btn--lg">
+            Découvrir les formations
+          </a>
+          <a href="#books" class="btn btn--ghost btn--lg">
+            Mes publications →
+          </a>
+        </div>
+      </div><!-- /hero__text -->
+
+      <!-- Colonne portrait (droite) -->
+      <div class="hero__visual" aria-hidden="false">
+        <div class="hero__portrait-wrap au d2">
+          <img
+            src="images/moutou_ben-riche_Portrait_Officiel.jpg"
+            alt="Portrait professionnel de Ben-Riche MOUNTOU, ingénieur électrotechnicien"
+            class="hero__portrait"
+            loading="eager"
+            width="370" height="493">
+          <!-- Badge flottant -->
+          <div class="hero__badge" aria-label="Expertise">
+            <span class="badge-pulse" aria-hidden="true"></span>
+            Expert Électrotechnique
+          </div>
+        </div>
+      </div><!-- /hero__visual -->
+
+    </div><!-- /hero__inner -->
+  </div>
+</section><!-- /hero -->
+
+<!--  STATS STRIP — Chiffres clés -->
+<section class="stats" aria-label="Chiffres clés">
+  <div class="container">
+    <div class="stats__flex" role="list">
+
+      <div class="stats__item reveal" role="listitem">
+        <span class="stats__num">6 500<span class="stats__sup">+</span></span>
+        <span class="stats__lbl">Heures de Formation</span>
+      </div>
+
+      <div class="stats__item reveal" role="listitem">
+        <span class="stats__num">2</span>
+        <span class="stats__lbl">Livres Publiés</span>
+      </div>
+
+      <div class="stats__item reveal" role="listitem">
+        <span class="stats__num">3<span class="stats__sup">+</span></span>
+        <span class="stats__lbl">Pays d'Intervention</span>
+      </div>
+
+      <div class="stats__item reveal" role="listitem">
+        <span class="stats__num">100<span class="stats__sup">%</span></span>
+        <span class="stats__lbl">Terrain & Pratique</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--  ABOUT — À propos de l'auteur/expert -->
+<section class="about" id="about" aria-labelledby="about-h">
+  <div class="container">
+    <div class="about__inner">
+
+      <!-- Gauche : texte biographique -->
+      <div class="about__left">
+        <div class="eyebrow section-eyebrow reveal">À propos</div>
+        <h2 class="section-h reveal" id="about-h">
+          Un ingénieur de<br>terrain, formateur<br>de <span style="color:var(--c-gold)">référence</span>
+        </h2>
+
+        <p class="section-sub reveal">
+          Basé à Pointe-Noire, Ben-Riche MOUNTOU est un ingénieur électricien et auteur dont le parcours est marqué par une quête absolue de la maîtrise pratique. 
+        </p><br>
+        <p class="section-sub reveal">
+          Après avoir consacré plus de 6 500 heures de recherche en autodidacte pour dompter les logiciels leaders du marché (AutoCAD, Caneco BT, Dialux, SEE Electrical, TIA Portal), il a développé une méthodologie unique conciliant normes internationales et réalités du terrain.
+        </p>
+        <div class="about__tags reveal">
+          <span class="tag">Bureau d'étude</span>
+          <span class="tag">Formation Pro</span>
+          <span class="tag">Norme NF C 15-100</span>
+          <span class="tag">EN 12464-1</span>
+          <span class="tag">Automatisation</span>
+          <span class="tag">Éclairage LED</span>
+          <span class="tag">Congo-Brazzaville</span>
+        </div>
+      </div>
+
+      <!-- Droite : citations + logiciels maîtrisés -->
+      <div class="about__right">
+        <blockquote class="about__quote reveal">
+          "La technique sans pédagogie reste stérile. Je forme des techniciens
+          capables d'agir seuls, avec rigueur et en toute sécurité, dès le premier chantier."
+          <br><br>
+          <strong style="color:var(--c-p);font-style:normal;">— Ben-Riche MOUNTOU</strong>
+        </blockquote>
+
+        <div class="reveal">
+          <p class="about__sw-label">Logiciels maîtrisés &amp; enseignés</p>
+          <div class="sw-grid">
+            <span class="sw-badge">AutoCAD</span>
+            <span class="sw-badge">CANECO BT</span>
+            <span class="sw-badge">DIALux</span>
+            <span class="sw-badge">TIA Portal</span>
+            <span class="sw-badge">Zelio Soft</span>
+            <span class="sw-badge">EPLAN</span>
+            <span class="sw-badge">Schneider SE</span>
+            <span class="sw-badge">Legrand</span>
+            <span class="sw-badge">Siemens</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--  ECOSYSTEM — Les 2 Entreprises FBE -->
+<section class="ecosystem" id="ecosystem">
+  <div class="container">
+    <div class="ecosystem__head reveal">
+      <div class="eyebrow"><i class="fa-solid fa-layer-group"></i> Notre Écosystème</div>
+      <h2 class="section-h reveal" id="about-h">Deux piliers pour votre réussite<span style="color:var(--c-gold)">.</span></h2>
+    </div>
+
+    <div class="ecosystem__grid">
+      <article class="eco-card eco-card--tech reveal">
+        <div class="eco-card__orb"></div>
+        <div class="eco-card__logo-wrap">
+          <img src="images/Logo_FBE_Technologie.jpeg" alt="FBE Technologies" class="eco-card__logo">
+        </div>
+        <h3 class="eco-card__title">FBE Technologies</h3>
+        <p class="eco-card__tagline">Ingénierie & Formation Professionnelle</p>
+        <p class="eco-card__desc">
+          Bureau d'études de référence opérant au Cameroun, au Congo et au Sénégal. Spécialisé en électricité industrielle et tertiaire.
+        </p>
+        <div class="eco-card__services">
+          <div class="eco-svc"><span class="eco-svc__dot"></span> Bureau d'études</div>
+          <div class="eco-svc"><span class="eco-svc__dot"></span> Formations Pro</div>
+          <div class="eco-svc"><span class="eco-svc__dot"></span> Audit Électrique</div>
+          <div class="eco-svc"><span class="eco-svc__dot"></span> Automatisation</div>
+        </div>
+        <div class="eco-card__hr"></div>
+        <div class="eco-card__contacts">
+          <div class="cline"><i class="fa-solid fa-envelope cline__ic"></i> contact@fbetechnologies.com</div>
+          <div class="cline"><i class="fa-solid fa-location-dot cline__ic"></i> Congo · Cameroun · Sénégal</div>
+        </div>
+        <div class="eco-card__footer">
+          <div class="eco-socials">
+            <a href="https://www.linkedin.com/company/fbetechnologies/" class="eco-soc-a" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.facebook.com/share/14cSLdk2nS9/" class="eco-soc-a" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="tel:+242050688339" class="eco-soc-a"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+          <a href="https://ucfwkgup.mychariow.shop" target="_blank" rel="noopener" class="btn btn--blue btn--sm">Boutique <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </article>
+
+      <article class="eco-card eco-card--travel reveal">
+        <div class="eco-card__orb"></div>
+        <div class="eco-card__logo-wrap">
+          <img src="images/Logo_FBE_Travel.jpeg" alt="FBE Travel" class="eco-card__logo">
+        </div>
+        <h3 class="eco-card__title">FBE Travel</h3>
+        <p class="eco-card__tagline">Accompagnement International</p>
+        <p class="eco-card__desc">
+          Agence spécialisée dans l'orientation et les procédures d'études à l'étranger (Maroc, Sénégal, Roumanie, Cameroun).
+        </p>
+        <div class="eco-card__services">
+          <div class="eco-svc"><span class="eco-svc__dot"></span> Orientation</div>
+          <div class="eco-svc"><span class="eco-svc__dot"></span> Études à l'étranger</div>
+          <div class="eco-svc"><span class="eco-svc__dot"></span> Installation</div>
+          <div class="eco-svc"><span class="eco-svc__dot"></span> Visas & Procédures</div>
+        </div>
+        <div class="eco-card__hr"></div>
+        <div class="eco-card__contacts">
+          <div class="cline"><i class="fa-solid fa-phone cline__ic"></i> +242 06 787 0891</div>
+          <div class="cline"><i class="fa-solid fa-location-dot cline__ic"></i> Brazzaville · Pointe-Noire</div>
+        </div>
+        <div class="eco-card__footer">
+          <div class="eco-socials">
+            <!-- <a href="https://www.instagram.com/mountoubenriche/" class="eco-soc-a"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/242050688339" class="eco-soc-a" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+         --> </div> 
+          <a href="tel:+237 91377857" class="btn btn--primary btn--sm">Se renseigner <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- livres -->
+<section class="books" id="books">
+  <div class="container">
+    <div class="books__head reveal">
+      <div class="eyebrow"><i class="fa-solid fa-book"></i> Publications Techniques</div>
+      <h2 class="section-h reveal" id="about-h">Ouvrages de référence pour électriciens<span style="color:var(--c-gold)">.</span></h2>
+    </div>
+
+    <div class="books__grid">
+      <article class="book-card reveal">
+        <div class="book-cover">
+          <img src="images/Couverture_ELECTRICITE.jpg" alt="L'Électricité pour les Électriciens">
+        </div>
+        <div class="book-info">
+          <p class="book-cat">Manuel Pratique</p>
+          <h3 class="book-title">L'Électricité pour les Électriciens</h3>
+          <p class="book-sub">Maîtriser les fondamentaux du métier.</p>
+          <p class="book-desc">Un guide complet conçu pour les professionnels du terrain, alliant théorie rigoureuse et applications pratiques.</p>
+          <div class="book-meta">
+            <span class="book-pill">Ben-Riche MOUNTOU</span>
+            <span class="book-pill">Format Papier & Numérique</span>
+          </div>
+          <a href="https://a.co/d/08gkILpA" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">Achatez sur Amazon<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </article>
+
+      <article class="book-card reveal">
+        <div class="book-cover">
+          <img src="images/Couverture_CONCEPTION.jpg" alt="Conception Électrique et Architecturale">
+        </div>
+        <div class="book-info">
+          <p class="book-cat">Expertise Ingénierie</p>
+          <h3 class="book-title">Conception Électrique et Architecturale</h3>
+          <p class="book-sub">Normes NF C 15-100 et design.</p>
+          <p class="book-desc">L'ouvrage de référence pour la conception de plans électriques conformes aux standards internationaux.</p>
+          <div class="book-meta">
+            <span class="book-pill">Ben-Riche MOUNTOU</span>
+            <span class="book-pill">Expertise Bureau d'Étude</span>
+          </div>
+          <a href="https://amzn.eu/d/0iBi1WhK" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">Acheter sur Amazon<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<!--  FORMATIONS — Bento Grid des cours -->
+<section class="formations" id="formations" aria-labelledby="form-h">
+  <div class="container">
+
+    <header class="formations__head">
+      <div class="eyebrow reveal">Formations &amp; Boutique Charios</div>
+      <h2 class="section-h reveal" id="form-h">
+        Maîtrisez les logiciels<br>indispensables du métier<span style="color:var(--c-gold)">.</span>
+      </h2>
+      <p class="formations__sub reveal">
+        Formations vidéos pratiques, ressources téléchargeables et accompagnements personnalisés —
+        directement disponibles sur la boutique officielle Charios de FBE Technologies.
+      </p>
+    </header>
+
+    <!-- BENTO GRID -->
+    <div class="bento" role="list" aria-label="Offres de formation">
+
+      <!-- AutoCAD — grande carte principale -->
+      <article class="f-card span-8 reveal" role="listitem" aria-labelledby="fc1-h">
+        <span class="f-ic" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
+        <p class="f-tag">Dessin Technique · CAO</p>
+        <h3 class="f-title" id="fc1-h">Formation AutoCAD Électrique</h3>
+        <p class="f-desc">
+          Maîtrisez AutoCAD pour concevoir des plans électriques professionnels conformes
+          aux normes. Schémas de distribution, plans d'implantation, bibliothèques de
+          symboles normalisés.
+        </p>
+        <ul class="f-pts" aria-label="Points clés">
+          <li class="f-pt"><span class="f-pt__d" aria-hidden="true"></span>Schémas unifilaires et multifilaires</li>
+          <li class="f-pt"><span class="f-pt__d" aria-hidden="true"></span>Plans d'implantation et cheminements</li>
+          <li class="f-pt"><span class="f-pt__d" aria-hidden="true"></span>Mise en page et cartouches techniques</li>
+        </ul>
+        <a href="https://ucfwkgup.mychariow.shop" target="_blank" rel="noopener" class="btn btn--blue">
+          Accéder à la formation →
+        </a>
+      </article>
+
+      <!-- CANECO BT — petite carte côte -->
+      <article class="f-card span-4 reveal" role="listitem" aria-labelledby="fc2-h">
+        <span class="f-ic" aria-hidden="true"><i class="fa-solid fa-bolt"></i></span>
+        <p class="f-tag">Dimensionnement</p>
+        <h3 class="f-title" id="fc2-h">CANECO BT</h3>
+        <p class="f-desc">
+          Dimensionnez vos câbles et protections électriques conformément à la norme
+          NF C 15-100 avec le logiciel leader du marché.
+        </p>
+        <a href="https://ucfwkgup.mychariow.shop" target="_blank" rel="noopener" class="btn btn--ghost" style="margin-top:auto">
+          Découvrir →
+        </a>
+      </article>
+
+      <!-- DIALux — carte moyenne -->
+      <article class="f-card span-5 reveal" role="listitem" aria-labelledby="fc3-h">
+        <span class="f-ic" aria-hidden="true"><i class="fa-solid fa-lightbulb"></i></span>
+        <p class="f-tag">Éclairage · EN 12464-1</p>
+        <h3 class="f-title" id="fc3-h">DIALux — Calcul d'éclairage</h3>
+        <p class="f-desc">
+          Concevez des installations d'éclairage performantes, confortables et énergétiquement
+          efficaces. Respect des normes EN 12464-1 pour tous types de locaux.
+        </p>
+        <ul class="f-pts">
+          <li class="f-pt"><span class="f-pt__d" aria-hidden="true"></span>Maquette 3D et rendu photométrique</li>
+          <li class="f-pt"><span class="f-pt__d" aria-hidden="true"></span>Calcul UGR et uniformité</li>
+        </ul>
+        <a href="https://ucfwkgup.mychariow.shop" target="_blank" rel="noopener" class="btn btn--blue">
+          Accéder →
+        </a>
+      </article>
+
+      <!-- TIA Portal / Zelio Soft — carte moyenne -->
+      <article class="f-card span-7 reveal" role="listitem" aria-labelledby="fc4-h">
+        <span class="f-ic" aria-hidden="true"><i class="fa-solid fa-robot"></i></span>
+        <p class="f-tag">Automatisme · API</p>
+        <h3 class="f-title" id="fc4-h">TIA Portal &amp; Zelio Soft</h3>
+        <p class="f-desc">
+          Programmez des automates Siemens S7 avec TIA Portal et des relais intelligents
+          Schneider avec Zelio Soft. De la logique combinatoire à la régulation PID.
+        </p>
+        <ul class="f-pts">
+          <li class="f-pt"><span class="f-pt__d" aria-hidden="true"></span>Ladder, Grafcet, FBD</li>
+          <li class="f-pt"><span class="f-pt__d" aria-hidden="true"></span>Simulation et mise en service</li>
+          <li class="f-pt"><span class="f-pt__d" aria-hidden="true"></span>Interfaces HMI / SCADA</li>
+        </ul>
+        <a href="https://ucfwkgup.mychariow.shop" target="_blank" rel="noopener" class="btn btn--blue">
+          Accéder à la formation →
+        </a>
+      </article>
+
+      <!-- Accompagnement / CTA principale -->
+      <article style="background: #2563eb;" class="f-card f-card--cta span-8 reveal" role="listitem">
+        <p class="cta-h">Accompagnement<br>personnalisé<span style="color:var(--c-gold)">.</span></p>
+        <p class="cta-d">
+          Besoin d'un suivi sur-mesure ? Bureau d'étude, conseil de projet, vérification
+          de conformité normative ou encadrement d'équipe — Ben-Riche MOUNTOU intervient
+          à distance ou sur site.
+        </p>
+        <div class="cta-btns">
+          <a href="https://ucfwkgup.mychariow.shop" target="_blank" rel="noopener"
+             class="btn btn--primary btn--lg">
+            Boutique Chariow →
+          </a>
+          <a href="mailto:contact@fbetechnologies.com"
+             class="btn btn--ghost btn--lg">
+            Envoyer un email
+          </a>
+        </div>
+      </article>
+
+      <!-- EPLAN / Autres logiciels -->
+      <article class="f-card span-4 reveal" role="listitem" aria-labelledby="fc5-h">
+        <span class="f-ic" aria-hidden="true"><i class="fa-solid fa-ruler"></i></span>
+        <p class="f-tag">Schémas Pro</p>
+        <h3 class="f-title" id="fc5-h">EPLAN &amp; autres</h3>
+        <p class="f-desc">
+          Schémas électriques industriels professionnels, armoires électriques, listes
+          de matériel automatisées.
+        </p>
+        <a href="https://ucfwkgup.mychariow.shop" target="_blank" rel="noopener" class="btn btn--ghost" style="margin-top:auto">
+          Explorer →
+        </a>
+      </article>
+
+    </div><!-- /bento -->
+  </div>
+</section><!-- /formations -->
+
+<!--  FOOTER / CONTACT -->
+<footer class="footer" id="contact" aria-label="Pied de page et contacts">
+  <div class="container">
+
+    <div class="footer__inner">
+
+      <!-- Brand -->
+      <div class="footer__brand">
+        <p class="footer__brand-name">
+          FB<span>E</span> Technologies
+        </p>
+        <p class="footer__brand-desc">
+          Cabinet d'Expertise en Ingénierie Électrique · Formation Professionnelle ·
+          Bureau d'Étude · Congo-Brazzaville &amp; en ligne.
+        </p>
+        <nav class="footer__socials" aria-label="Réseaux sociaux">
+          <a href="https://www.linkedin.com/company/fbetechnologies/" class="fsoc" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.facebook.com/share/14cSLdk2nS9/" class="fsoc" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="fsoc" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34l-.01-8.41a8.16 8.16 0 0 0 4.78 1.52V5.03a4.85 4.85 0 0 1-1-.34z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/mountoubenriche/" class="fsoc" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.youtube.com/channel/UC6CNNwgYrcO3eAzBMvkQ75Q" class="fsoc" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="var(--c-bg)"/></svg>
+          </a>
+        </nav>
+      </div><!-- /brand -->
+
+      <!-- Liens rapides -->
+      <nav aria-label="Liens rapides">
+        <p class="footer__col-h">Navigation</p>
+        <ul class="footer__links">
+          <li><a href="#about"      class="footer__lnk">À propos</a></li>
+          <li><a href="#ecosystem"  class="footer__lnk">Nos entreprises</a></li>
+          <li><a href="#books"      class="footer__lnk">Publications</a></li>
+          <li><a href="#formations" class="footer__lnk">Formations</a></li>
+          <li><a href="https://ucfwkgup.mychariow.shop" target="_blank" rel="noopener" class="footer__lnk">Boutique Chariow ↗</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contact -->
+      <address>
+        <p class="footer__col-h">Contact</p>
+        <ul class="footer__links" style="font-style:normal">
+          <li><a href="tel:+242050688339" class="footer__lnk">+242 05 068 8339</a></li>
+          <li><a href="mailto:contact@fbetechnologies.com" class="footer__lnk">contact@fbetechnologies.com</a></li>
+          <li><a href="http://www.fbetechnologies.com" target="_blank" rel="noopener" class="footer__lnk">www.fbetechnologies.com</a></li>
+          <li class="footer__lnk" style="cursor:default;color:var(--c-m)">Congo-Brazzaville · En ligne</li>
+        </ul>
+      </address>
+
+    </div><!-- /footer__inner -->
+
+    <div class="footer__bottom">
+      <p class="footer__copy">
+        &copy; 2026 <span>FBE Technologies & FBE Travel</span>. Tous droits réservés.
+        Ben-Riche MOUNTOU - Ingénieur Électrotechnicien.
+      </p>
+      <p class="footer__copy">
+        Site conçu par LOUTALADIO Danick Arcel avec <span>♥</span> - Stack HTML5 + CSS3 Pur
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+<!--  JAVASCRIPT MINIMAL — Header + Reveal -->
+<script>
+  /* === Header scroll effect === */
+  const header = document.getElementById('js-header');
+  const onScroll = () => {
+    header.classList.toggle('scrolled', window.scrollY > 30);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* === Intersection Observer — animations reveal === */
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    // Fallback
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  }
+</script>
+
+</body>
+</html>
