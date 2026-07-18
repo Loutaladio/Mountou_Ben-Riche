@@ -13,6 +13,637 @@
   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
   <link rel="manifest" href="images/site.webmanifest">
   <meta name="p:domain_verify" content="d104602d8342dfc9c1483ac48377ab78"/>
+
+  <!-- SCHEMA.ORG -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+
+    /* ──────────────────────────────────────────────
+       1. WEBSITE
+    ────────────────────────────────────────────── */
+    {
+      "@type": "WebSite",
+      "@id": "https://mountoubenriche.netlify.app/#website",
+      "name": "FBE Technologies — Ben-Riche MOUNTOU",
+      "url": "https://mountoubenriche.netlify.app",
+      "description": "Site officiel de Ben-Riche MOUNTOU, ingénieur électrotechnicien, auteur et fondateur de FBE Technologies et FBE Travel, basé à Pointe-Noire, Congo-Brazzaville.",
+      "inLanguage": "fr-CG",
+      "publisher": { "@id": "https://mountoubenriche.netlify.app/#organization-fbe-technologies" },
+      "author":    { "@id": "https://mountoubenriche.netlify.app/#person-ben-riche-mountou" }
+    },
+
+    /* ──────────────────────────────────────────────
+       2. WEBPAGE — Page d'accueil (page principale de l'entité)
+    ────────────────────────────────────────────── */
+    {
+      "@type": "WebPage",
+      "@id": "https://mountoubenriche.netlify.app/#webpage-home",
+      "url": "https://mountoubenriche.netlify.app",
+      "name": "Ben-Riche MOUNTOU — Ingénieur Électrotechnicien, Auteur & Fondateur FBE",
+      "description": "Page principale de Ben-Riche MOUNTOU, expert en ingénierie électrique, auteur de deux ouvrages techniques et fondateur de FBE Technologies et FBE Travel à Pointe-Noire, Congo-Brazzaville.",
+      "isPartOf": { "@id": "https://mountoubenriche.netlify.app/#website" },
+      "about": { "@id": "https://mountoubenriche.netlify.app/#person-ben-riche-mountou" },
+      "inLanguage": "fr-CG",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://mountoubenriche.netlify.app/images/moutou_ben-riche_Portrait_Officiel.jpg"
+      }
+    },
+
+    /* ──────────────────────────────────────────────
+       3. PERSON — Ben-Riche MOUNTOU
+          (entité centrale — signal le plus fort pour le Knowledge Panel)
+    ────────────────────────────────────────────── */
+    {
+      "@type": "Person",
+      "@id": "https://mountoubenriche.netlify.app/#person-ben-riche-mountou",
+
+      "name": "Ben-Riche MOUNTOU",
+      "alternateName": [
+        "Mountou Ben-Riche",
+        "Mountou Ben-riche le sauveur",
+        "Ben Riche Mountou",
+        "MOUNTOU Ben-Riche"
+      ],
+      "givenName": "Ben-Riche",
+      "familyName": "MOUNTOU",
+      "honorificPrefix": "Ing.",
+
+      "jobTitle": [
+        "Ingénieur Électrotechnicien",
+        "CEO & Fondateur",
+        "Formateur Professionnel",
+        "Auteur"
+      ],
+
+      "description": "Ben-Riche MOUNTOU est ingénieur électricien, auteur et expert reconnu en ingénierie industrielle et électrotechnique, basé à Pointe-Noire, Congo-Brazzaville. Après l'obtention de sa licence, il a consacré plus de 6 500 heures de recherche autodidacte pour maîtriser les outils leaders du marché : AutoCAD, Caneco BT, DIALux, SEE Electrical et TIA Portal. Fondateur et CEO de FBE Technologies — bureau d'études et centre de formation professionnelle opérant au Cameroun, au Congo et au Sénégal — et de FBE Travel, agence d'accompagnement et d'orientation de voyage internationale. Il est l'auteur de deux ouvrages techniques de référence : « L'Électricité pour les Électriciens » (Avril 2025) et « Conception Électrique et Architecturale ».",
+
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://mountoubenriche.netlify.app/images/moutou_ben-riche_Portrait_Officiel.jpg",
+        "caption": "Ben-Riche MOUNTOU — Ingénieur Électrotechnicien & Fondateur FBE Technologies",
+        "width": 1000,
+        "height": 1000
+      },
+
+      "url": "https://mountoubenriche.netlify.app",
+      "mainEntityOfPage": { "@id": "https://mountoubenriche.netlify.app/#webpage-home" },
+
+      "birthPlace": {
+        "@type": "Place",
+        "name": "Pointe-Noire, République du Congo",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Pointe-Noire",
+          "addressCountry": "CG"
+        }
+      },
+
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pointe-Noire",
+        "addressRegion": "Kouilou",
+        "addressCountry": "CG"
+      },
+
+      "nationality": {
+        "@type": "Country",
+        "name": "République du Congo",
+        "sameAs": "https://www.wikidata.org/wiki/Q971"
+      },
+
+      "knowsLanguage": [
+        { "@type": "Language", "name": "French", "alternateName": "fr" }
+      ],
+
+      /* TODO #1 — Remplace "Licence en Génie Électrique" par le nom exact
+         de ta formation et ajoute le nom de l'université si tu veux */
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "degree",
+        "name": "Licence en Génie Électrique"
+      },
+
+      "hasOccupation": [
+        {
+          "@type": "Occupation",
+          "name": "Ingénieur Électrotechnicien",
+          "description": "Expert en ingénierie électrique industrielle et tertiaire. Spécialisé dans les normes NF C 15-100, EN 12464-1 et les systèmes d'automatisation industrielle (TIA Portal, Zelio Soft).",
+          "occupationLocation": {
+            "@type": "Country",
+            "name": "République du Congo"
+          }
+        },
+        {
+          "@type": "Occupation",
+          "name": "Formateur Professionnel en Génie Électrique",
+          "description": "Formateur sur AutoCAD Électrique, Caneco BT, DIALux, TIA Portal, Zelio Soft, EPLAN, Schneider SE, Legrand et Siemens."
+        },
+        {
+          "@type": "Occupation",
+          "name": "Chef d'Entreprise - Fondateur",
+          "description": "CEO et fondateur de FBE Technologies et FBE Travel au Congo-Brazzaville."
+        }
+      ],
+
+      "knowsAbout": [
+        "Ingénierie électrique",
+        "Électrotechnique industrielle",
+        "AutoCAD Électrique",
+        "Caneco BT",
+        "DIALux",
+        "SEE Electrical",
+        "TIA Portal",
+        "Zelio Soft",
+        "EPLAN",
+        "Schneider Electric SE",
+        "Legrand",
+        "Siemens",
+        "Norme NF C 15-100",
+        "Norme EN 12464-1",
+        "Bureau d'études électriques",
+        "Schémas unifilaires et multifiaires",
+        "Plans d'implantation",
+        "Automatisation industrielle",
+        "Éclairage LED professionnel",
+        "SCADA",
+        "Ladder Grafcet FBD",
+        "Formation professionnelle en électricité",
+        "Audit électrique",
+        "Dimensionnement câbles et protections"
+      ],
+
+      "worksFor": { "@id": "https://mountoubenriche.netlify.app/#organization-fbe-technologies" },
+
+      "founder": [
+        { "@id": "https://mountoubenriche.netlify.app/#organization-fbe-technologies" },
+        { "@id": "https://mountoubenriche.netlify.app/#organization-fbe-travel" }
+      ],
+
+      "author": [
+        { "@id": "https://mountoubenriche.netlify.app/#book-electricite-electriciens" },
+        { "@id": "https://mountoubenriche.netlify.app/#book-conception-electrique" }
+      ],
+
+      /* sameAs = le nerf de la guerre pour le Knowledge Panel.
+         Google Books (livres) sont ici les liens les plus puissants. */
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q140590902",
+        "https://www.linkedin.com/in/ben-riche-mountou-7298671bb/",
+        "https://www.instagram.com/mountoubenriche/",
+        "https://www.youtube.com/channel/UC6CNNwgYrcO3eAzBMvkQ75Q",
+        "https://www.youtube.com/@FormationElectricite",
+        "https://about.me/mountou.ben-riche",
+        "https://www.threads.com/@mountoubenriche",
+        "https://www.pinterest.com/mountoubenriche/",
+        "https://www.facebook.com/share/14cSLdk2nS9/",
+        "https://www.tiktok.com/@formation.et.bure4",
+        "https://books.google.cg/books?id=U53kEQAAQBAJ",
+        "https://books.google.cg/books?id=v5zkEQAAQBAJ",
+        "https://a.co/d/08gkILpA",
+        "https://amzn.eu/d/0iBi1WhK"
+      ]
+    },
+
+    /* ──────────────────────────────────────────────
+       4. ORGANIZATION — FBE Technologies
+    ────────────────────────────────────────────── */
+    {
+      "@type": ["Organization", "ProfessionalService", "EducationalOrganization"],
+      "@id": "https://mountoubenriche.netlify.app/#organization-fbe-technologies",
+
+      "name": "FBE Technologies",
+      "legalName": "FBE Technologies",
+      "alternateName": "Cabinet d'Expertise en Ingénierie Électrique",
+      "slogan": "Sécurité · Fiabilité · Professionnalisme",
+
+      "description": "FBE Technologies est un bureau d'études, un centre de formation professionnelle, de conseil et d'orientation, ainsi qu'un prestataire de services dans les secteurs du bâtiment, de l'énergie et de l'industrie. Opère au Cameroun, au Congo et au Sénégal.",
+
+      "url": "https://fbetechnologies.com",
+
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://mountoubenriche.netlify.app/images/Logo_FBE_Technologie.jpeg",
+        "width": 500,
+        "height": 500
+      },
+      "image": "https://mountoubenriche.netlify.app/images/Logo_FBE_Technologie.jpeg",
+
+      "founder":  { "@id": "https://mountoubenriche.netlify.app/#person-ben-riche-mountou" },
+      "employee": { "@id": "https://mountoubenriche.netlify.app/#person-ben-riche-mountou" },
+
+      "email": "contact@fbetechnologies.com",
+      "telephone": "+242050688339",
+
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+242050688339",
+          "contactType": "customer service",
+          "email": "contact@fbetechnologies.com",
+          "availableLanguage": "French"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+242067870891",
+          "contactType": "sales",
+          "availableLanguage": "French"
+        }
+      ],
+
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pointe-Noire",
+        "addressRegion": "Kouilou",
+        "addressCountry": "CG"
+      },
+
+      "areaServed": [
+        { "@type": "Country", "name": "République du Congo",  "sameAs": "https://www.wikidata.org/wiki/Q971" },
+        { "@type": "Country", "name": "Cameroun",            "sameAs": "https://www.wikidata.org/wiki/Q1009" },
+        { "@type": "Country", "name": "Sénégal",             "sameAs": "https://www.wikidata.org/wiki/Q1041" }
+      ],
+
+      "knowsAbout": [
+        "Ingénierie électrique",
+        "Bureau d'études",
+        "Formation professionnelle",
+        "Norme NF C 15-100",
+        "AutoCAD",
+        "Caneco BT",
+        "DIALux",
+        "TIA Portal"
+      ],
+
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services FBE Technologies",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Services de Bureau d'Étude",
+              "description": "Conception de plans électriques, schémas unifilaires et multifiaires, plans d'implantation et cartouches techniques conformes aux normes NF C 15-100 et EN 12464-1."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Prestations de Services — Sur site et à distance",
+              "description": "Accompagnement technique et expertise terrain pour projets électriques industriels et tertiaires."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Formations Professionnelles en Génie Électrique",
+              "description": "Formations pratiques sur AutoCAD Électrique, Caneco BT, DIALux, TIA Portal et Zelio Soft pour techniciens et ingénieurs."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Vente de Logiciels Spécialisés",
+              "description": "Vente de licences professionnelles : AutoCAD, Caneco BT, DIALux, SEE Electrical, EPLAN, TIA Portal, Zelio Soft."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Conseil et Orientation Personnalisés",
+              "description": "Accompagnement sur mesure pour la conception et la réalisation de projets électriques industriels et bâtiment."
+            }
+          }
+        ]
+      },
+
+      /* TODO #2 — Ajoute le lien Google Business Profile ici quand tu l'as
+         (ex: "https://maps.google.com/?cid=XXXXXXXXX") déjà fait*/
+      "sameAs": [
+        "https://share.google/zcvsTVivvTqvIdd8k"
+        "https://www.linkedin.com/company/fbetechnologies/",
+        "https://www.facebook.com/profile.php?id=61589301435406",
+        "https://www.facebook.com/share/14cSLdk2nS9/",
+        "https://www.tiktok.com/@formation.et.bure4",
+        "https://www.youtube.com/@FormationElectricite",
+        "https://ucfwkgup.mychariow.shop"
+      ]
+    },
+
+    /* ──────────────────────────────────────────────
+       5. ORGANIZATION — FBE Travel
+    ────────────────────────────────────────────── */
+    {
+      "@type": ["Organization", "TravelAgency", "LocalBusiness"],
+      "@id": "https://mountoubenriche.netlify.app/#organization-fbe-travel",
+
+      "name": "FBE Travel",
+      "legalName": "FBE Travel",
+      "alternateName": "Agence de Voyage et d'Accompagnement International",
+      "slogan": "On commence la procédure avec vous ici, jusqu'à l'autre côté — on voyage avec vous.",
+
+      "description": "FBE Travel est une agence de voyage et d'accompagnement international opérant à Brazzaville et Pointe-Noire, Congo. Elle accompagne étudiants et visiteurs dans leurs procédures d'études et d'installation à l'étranger : Maroc, Sénégal, Cameroun, Roumanie.",
+
+      "url": "https://mountoubenriche.netlify.app",
+
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://mountoubenriche.netlify.app/images/Logo_FBE_Travel.jpeg"
+      },
+
+      "founder": { "@id": "https://mountoubenriche.netlify.app/#person-ben-riche-mountou" },
+
+      "location": [
+        {
+          "@type": "Place",
+          "name": "FBE Travel — Pointe-Noire",
+          "telephone": "+242050688339",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Quartier OCH, en face de la Station Puma de Saint-Pierre",
+            "addressLocality": "Pointe-Noire",
+            "addressCountry": "CG"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "FBE Travel — Brazzaville",
+          "telephone": "+242068662757",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Arrêt marché massengo, Complexe scolaire mélichanvie",
+            "addressLocality": "Brazzaville",
+            "addressCountry": "CG"
+          }
+        }
+      ],
+
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+242050688339",
+          "contactType": "customer service",
+          "name": "Pointe-Noire — WhatsApp & Appel",
+          "availableLanguage": "French"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+242068662757",
+          "contactType": "customer service",
+          "name": "Brazzaville — Appel",
+          "availableLanguage": "French"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+242057578301",
+          "contactType": "customer service",
+          "name": "Brazzaville — WhatsApp",
+          "availableLanguage": "French"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+242067870891",
+          "contactType": "customer service",
+          "name": "Contact général",
+          "availableLanguage": "French"
+        }
+      ],
+
+      "areaServed": [
+        { "@type": "Country", "name": "Maroc",    "sameAs": "https://www.wikidata.org/wiki/Q1028" },
+        { "@type": "Country", "name": "Sénégal",  "sameAs": "https://www.wikidata.org/wiki/Q1041" },
+        { "@type": "Country", "name": "Cameroun", "sameAs": "https://www.wikidata.org/wiki/Q1009" },
+        { "@type": "Country", "name": "Roumanie", "sameAs": "https://www.wikidata.org/wiki/Q218" }
+      ],
+
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services FBE Travel",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Orientation Scolaire Internationale",
+              "description": "Accompagnement complet pour les étudiants congolais : Maroc, Sénégal, Cameroun, Roumanie."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Formation Professionnelle à l'Étranger",
+              "description": "Procédures complètes pour formations professionnelles internationales."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Suivi et Accompagnement à l'Arrivée",
+              "description": "Prise en charge intégrale depuis le Congo jusqu'à l'installation définitive à l'étranger."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Réservation et Vente de Billets d'Avion"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Procédure Étude — Maroc (tout inclus)",
+              "priceSpecification": { "@type": "PriceSpecification", "price": "400000", "priceCurrency": "XAF" }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Procédure Étude — Sénégal (tout inclus)",
+              "priceSpecification": { "@type": "PriceSpecification", "price": "350000", "priceCurrency": "XAF" }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Procédure Étude — Cameroun (tout inclus)",
+              "priceSpecification": { "@type": "PriceSpecification", "price": "300000", "priceCurrency": "XAF" }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Procédure Étude — Roumanie (tout inclus)",
+              "priceSpecification": { "@type": "PriceSpecification", "price": "800000", "priceCurrency": "XAF" }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Procédure Visiteur — Maroc",
+              "priceSpecification": { "@type": "PriceSpecification", "price": "150000", "priceCurrency": "XAF" }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Procédure Visiteur — Sénégal",
+              "priceSpecification": { "@type": "PriceSpecification", "price": "250000", "priceCurrency": "XAF" }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Procédure Visiteur — Cameroun",
+              "priceSpecification": { "@type": "PriceSpecification", "price": "250000", "priceCurrency": "XAF" }
+            }
+          }
+        ]
+      }
+    },
+
+    /* ──────────────────────────────────────────────
+       6. BOOK — L'Électricité pour les Électriciens
+          Signal fort : Google Books + Amazon = 2 liens d'autorité
+    ────────────────────────────────────────────── */
+    {
+      "@type": "Book",
+      "@id": "https://mountoubenriche.netlify.app/#book-electricite-electriciens",
+
+      "name": "L'Électricité pour les Électriciens",
+      "alternateName": "ELECTRICITE POUR LES ELECTRICIENS",
+      "headline": "Les bases, les secrets et les erreurs à éviter",
+
+      "author":    { "@id": "https://mountoubenriche.netlify.app/#person-ben-riche-mountou" },
+      "publisher": { "@id": "https://mountoubenriche.netlify.app/#organization-fbe-technologies" },
+
+      "datePublished": "2025-04",
+      "inLanguage": "fr",
+      "bookEdition": "Première édition",
+      "bookFormat": "https://schema.org/Paperback",
+
+      "description": "Guide pratique complet pour les électriciens professionnels. Couvre les bases de l'électricité, les techniques du métier et les erreurs à éviter sur chantier. Alliant théorie rigoureuse et applications pratiques. Publié en Avril 2025 par FBE Technologies.",
+
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://mountoubenriche.netlify.app/images/N_Premiere_de_Couverture.jpg"
+      },
+
+      "genre": ["Ingénierie électrique", "Manuel technique", "Formation professionnelle"],
+
+      "about": [
+        { "@type": "Thing", "name": "Électricité" },
+        { "@type": "Thing", "name": "Ingénierie électrique" },
+        { "@type": "Thing", "name": "Formation professionnelle" },
+        { "@type": "Thing", "name": "Électrotechnique" }
+      ],
+
+      /* TODO #3 — Ajoute l'ISBN si vous l'avez (très utile pour la reconnaissance du livre) */
+
+      "offers": {
+        "@type": "Offer",
+        "url": "https://a.co/d/08gkILpA",
+        "seller": { "@type": "Organization", "name": "Amazon" },
+        "availability": "https://schema.org/InStock"
+      },
+
+      "workExample": {
+        "@type": "Book",
+        "bookFormat": "https://schema.org/EBook",
+        "url": "https://books.google.cg/books?id=U53kEQAAQBAJ",
+        "potentialAction": {
+          "@type": "ReadAction",
+          "target": "https://books.google.cg/books?id=U53kEQAAQBAJ"
+        }
+      },
+
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q140591964",
+        "https://books.google.cg/books?id=U53kEQAAQBAJ",
+        "https://a.co/d/08gkILpA"
+      ]
+    },
+
+    /* ──────────────────────────────────────────────
+       7. BOOK — Conception Électrique et Architecturale
+    ────────────────────────────────────────────── */
+    {
+      "@type": "Book",
+      "@id": "https://mountoubenriche.netlify.app/#book-conception-electrique",
+
+      "name": "Conception Électrique et Architecturale",
+      "alternateName": "CONCEPTION ELECTRIQUE ARCHITECHTURALE",
+      "headline": "Guide pratique de mise en œuvre des normes NF C 15-100, EN 12464-1 et règles d'application",
+
+      "author":    { "@id": "https://mountoubenriche.netlify.app/#person-ben-riche-mountou" },
+      "publisher": { "@id": "https://mountoubenriche.netlify.app/#organization-fbe-technologies" },
+
+      "datePublished": "2025",
+      "inLanguage": "fr",
+      "bookFormat": "https://schema.org/Paperback",
+
+      "description": "Ouvrage de référence pour la conception de plans électriques conformes aux standards internationaux NF C 15-100 et EN 12464-1. Le manuel indispensable pour bureaux d'études et ingénieurs électrotechniciens.",
+
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://mountoubenriche.netlify.app/images/coverPremiere_de_Couverture.jpg"
+      },
+
+      "genre": ["Ingénierie électrique", "Normes techniques", "Bureau d'études"],
+
+      "about": [
+        { "@type": "Thing", "name": "Norme NF C 15-100" },
+        { "@type": "Thing", "name": "Norme EN 12464-1" },
+        { "@type": "Thing", "name": "Conception électrique" },
+        { "@type": "Thing", "name": "Plans architecturaux" },
+        { "@type": "Thing", "name": "Bureau d'études" }
+      ],
+
+      /* TODO #4 — Ajoute l'ISBN si vous l'avez */
+
+      "offers": {
+        "@type": "Offer",
+        "url": "https://amzn.eu/d/0iBi1WhK",
+        "seller": { "@type": "Organization", "name": "Amazon" },
+        "availability": "https://schema.org/InStock"
+      },
+
+      "workExample": {
+        "@type": "Book",
+        "bookFormat": "https://schema.org/EBook",
+        "url": "https://books.google.cg/books?id=v5zkEQAAQBAJ",
+        "potentialAction": {
+          "@type": "ReadAction",
+          "target": "https://books.google.cg/books?id=v5zkEQAAQBAJ"
+        }
+      },
+
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q140592132",
+        "https://books.google.cg/books?id=v5zkEQAAQBAJ",
+        "https://amzn.eu/d/0iBi1WhK"
+      ]
+    }
+
+  ]
+}
+</script>
 </head>
 <body>
 
